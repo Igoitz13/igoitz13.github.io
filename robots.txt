@@ -1,4 +1,9 @@
 User-agent: *
+# Guías traducidas automáticamente y páginas de precio/arrendamiento por comunidad:
+# fuera del rastreo (13-11-2026), para que Google valore solo las páginas principales.
+Disallow: /lurra/guia/*/
+Disallow: /lurra/guia/precio-hectarea-
+Disallow: /lurra/guia/arrendamiento-hectarea-
 Allow: /
 
 Sitemap: https://igoitz13.github.io/sitemap.xml
