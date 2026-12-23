@@ -1,7 +1,7 @@
 User-agent: *
-# Guías traducidas automáticamente y páginas de precio/arrendamiento por comunidad:
-# fuera del rastreo (13-11-2026), para que Google valore solo las páginas principales.
-Disallow: /lurra/guia/*/
+# Páginas de precio y arrendamiento por comunidad: fuera del rastreo (13-11-2026).
+# Las guías traducidas (/lurra/guia/<idioma>/) no se bloquean aquí: desde el 23-12-2026 llevan noindex,
+# y Google tiene que poder abrirlas para leerlo.
 Disallow: /lurra/guia/precio-hectarea-
 Disallow: /lurra/guia/arrendamiento-hectarea-
 Allow: /
